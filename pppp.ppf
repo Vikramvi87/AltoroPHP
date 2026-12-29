@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project default_configuration_name="Configuration 1" fallback_default_config_name="Configuration 1" file_encoding="ISO-8859-1" include_log="false" ltd_name="php" name="pppp" version="10.9.0">
+	<Configuration name="Configuration 1"/>
+	<Source exclude="false" path=".\.htaccess" web="false"/>
+	<Source exclude="false" path=".\.settings" web="false"/>
+	<Source exclude="false" path=".\admin" web="false"/>
+	<Source exclude="false" path=".\bank" web="false"/>
+	<Source exclude="false" path=".\comment.php" web="false"/>
+	<Source exclude="false" path=".\default.php" web="false"/>
+	<Source exclude="false" path=".\feedback.php" web="false"/>
+	<Source exclude="false" path=".\images" web="false"/>
+	<Source exclude="false" path=".\include" web="false"/>
+	<Source exclude="false" path=".\index.php" web="false"/>
+	<Source exclude="false" path=".\js" web="false"/>
+	<Source exclude="false" path=".\pr" web="false"/>
+	<Source exclude="false" path=".\search.php" web="false"/>
+	<Source exclude="false" path=".\static" web="false"/>
+	<Source exclude="false" path=".\subscribe.php" web="false"/>
+	<Source exclude="false" path=".\survey_questions.php" web="false"/>
+	<ProjectScanSettings secret_scanner="false"/>
+</Project>
